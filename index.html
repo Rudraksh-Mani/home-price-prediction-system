@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Price Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏠 Home Price Prediction</h1>
+        <p>Enter house details, select sector, and amenities to estimate price in ₹</p>
+
+        <form id="priceForm">
+            <div class="input-group">
+                <label for="area">Area (sq.ft.)</label>
+                <input type="number" id="area" placeholder="e.g. 2000" required>
+            </div>
+            <div class="input-group">
+                <label for="bedrooms">Bedrooms</label>
+                <input type="number" id="bedrooms" placeholder="e.g. 3" required>
+            </div>
+            <div class="input-group">
+                <label for="bathrooms">Bathrooms</label>
+                <input type="number" id="bathrooms" placeholder="e.g. 2" required>
+            </div>
+            <div class="input-group">
+                <label for="location">Sector</label>
+                <select id="location" required>
+                    <option value="Sector 17, Chandigarh">Sector 17</option>
+                    <option value="Sector 22, Chandigarh">Sector 22</option>
+                    <option value="Sector 35, Chandigarh">Sector 35</option>
+                    <option value="Sector 44, Chandigarh">Sector 44</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Amenities:</label>
+                <label><input type="checkbox" id="garden"> Garden</label>
+                <label><input type="checkbox" id="gym"> Gym</label>
+                <label><input type="checkbox" id="lawn"> Lawn</label>
+                <label><input type="checkbox" id="pool"> Swimming Pool</label>
+                <label><input type="checkbox" id="parking"> Parking</label>
+            </div>
+        </form>
+
+        <h2 id="result"></h2>
+        <p id="note" style="color: gray; font-style: italic;"></p>
+
+        <canvas id="priceChart" width="600" height="400"></canvas>
+        <button id="downloadBtn">Download Chart</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
